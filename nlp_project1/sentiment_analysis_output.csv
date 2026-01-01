@@ -1,0 +1,102 @@
+Choose your gender,Age,What is your course?,Your current year of Study,risk,risk_label,vader_compound,vader_sentiment,textblob_polarity,textblob_sentiment
+Female,18.0,Engineering,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Male,21.0,Islamic education,year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,19.0,BIT,Year 1,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,22.0,Laws,year 3,1,High Risk,0.25,Positive,0.0,Neutral
+Male,23.0,Mathemathics,year 4,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,19.0,Engineering,Year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,23.0,Pendidikan islam,year 2,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,18.0,BCS,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,19.0,Human Resources,Year 2,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,18.0,Irkhs,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Female,20.0,Psychology,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,24.0,Engineering,Year 3,1,High Risk,0.25,Positive,0.0,Neutral
+Female,18.0,BCS,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,19.0,Engineering,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,KENMS,Year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,24.0,BCS,Year 3,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,24.0,Accounting ,year 3,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,24.0,ENM,year 4,1,High Risk,0.8689,Positive,0.0,Neutral
+Female,20.0,BIT,Year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,18.0,Marine science,year 2,1,High Risk,0.8689,Positive,0.0,Neutral
+Female,19.0,Engineering,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,18.0,KOE,Year 2,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,24.0,BCS,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,24.0,Engineering,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,23.0,BCS,Year 3,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,18.0,Banking Studies,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,19.0,Engineering,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,18.0,Engineering,Year 2,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,24.0,BIT,Year 3,1,High Risk,0.8689,Positive,0.0,Neutral
+Female,24.0,BCS,year 4,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,23.0,Business Administration,Year 2,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,18.0,BCS,year 2,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,19.0,BCS,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,18.0,BCS,Year 2,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,19.0,BIT,year 1,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,18.0,Engineering,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,Law,Year 3,1,High Risk,0.25,Positive,0.0,Neutral
+Female,19.0,BIT,year 1,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,18.0,KIRKHS,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,24.0,Engineering,Year 2,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,24.0,BIT,Year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,22.0,Engineering,year 4,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,20.0,Usuluddin ,year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,19.0,BIT,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,23.0,TAASL,year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,18.0,BCS,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Female,19.0,Engineering,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,18.0,Engine,year 4,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,24.0,BCS,year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,24.0,BCS,year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,23.0,ALA,year 1,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,18.0,BCS,year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,19.0,Biomedical science,year 3,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,20.0,koe,year 3,1,High Risk,0.8689,Positive,0.0,Neutral
+Female,19.0,BCS,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Male,21.0,BCS,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,23.0,Kirkhs,Year 3,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,20.0,BENL,Year 3,1,High Risk,0.25,Positive,0.0,Neutral
+Female,18.0,BCS,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,23.0,Benl,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,IT,Year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,19.0,BCS,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,CTS,Year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,24.0,engin,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,24.0,Engine,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,23.0,Econs,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Female,18.0,KOE,Year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,19.0,MHSC,Year 3,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,18.0,Malcom,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,24.0,Kop,year 4,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,24.0,Biomedical science,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,Laws,Year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,19.0,BIT,Year 3,1,High Risk,0.25,Positive,0.0,Neutral
+Male,18.0,Biomedical science,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,24.0,BIT,Year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,24.0,KOE,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Female,23.0,Engineering,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,18.0,Human Sciences ,Year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,19.0,Biotechnology,Year 3,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,Engineering,year 4,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,24.0,Communication ,Year 2,1,High Risk,0.8689,Positive,0.0,Neutral
+Female,24.0,Diploma Nursing,year 2,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,19.0,Engineering,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Female,19.0,Pendidikan Islam ,Year 2,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,23.0,Radiography,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,psychology,year 1,1,High Risk,0.25,Positive,0.0,Neutral
+Female,19.0,Fiqh fatwa ,Year 3,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,18.0,psychology,year 1,1,High Risk,0.7096,Positive,0.0,Neutral
+Male,24.0,BIT,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,24.0,Engineering,Year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,23.0,DIPLOMA TESL,Year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,18.0,Koe,Year 2,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,19.0,KOE,year 2,1,High Risk,0.25,Positive,0.0,Neutral
+Female,18.0,BENL,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,24.0,Fiqh,Year 3,1,High Risk,-0.4404,Negative,0.0,Neutral
+Female,18.0,Islamic Education,year 1,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Female,21.0,BCS,year 1,1,High Risk,-0.4404,Negative,0.0,Neutral
+Male,18.0,Engineering,Year 2,1,High Risk,0.25,Positive,0.0,Neutral
+Female,19.0,Nursing ,Year 3,1,High Risk,0.7096,Positive,0.0,Neutral
+Female,23.0,Pendidikan Islam,year 4,0,Low Risk,-0.7783,Negative,0.0,Neutral
+Male,20.0,Biomedical science,Year 2,0,Low Risk,-0.7783,Negative,0.0,Neutral
